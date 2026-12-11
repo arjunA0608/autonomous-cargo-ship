@@ -14,8 +14,3 @@ The Modelio project includes a system internal block diagram and subsystem views
 
 A separate 1,000-trial Monte Carlo voyage simulation estimated a 34.3% chance of meeting the 96-hour arrival target in the modeled scenario. Median arrival was 98.4 hours; the 90th percentile was 106.5 hours. These are simulation outputs, not observed operational performance.
 
-## Model archive
-
-[Download the original Modelio project archive](model/Autonomous_Cargo_Ship.zip). The archive's configuration identifies Modelio 6.2 and SysML Architect 6.2. Keep the archive intact and try it in a fresh workspace with the matching version and module. Its configuration includes local paths from the original workspace, so it may require relinking model components on a different computer. Import on another computer has not been tested.
-
-The archive is intended for this private repository. Review local paths and project contents before sharing it more widely.
